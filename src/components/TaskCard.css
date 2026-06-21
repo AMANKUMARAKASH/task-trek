@@ -1,0 +1,55 @@
+.task_card{
+    width: 100%;
+    min-height: 120px;
+    border: 1px solid #dcdcdc;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    cursor: grab;
+}
+
+.task_card:active{
+opacity: 0.7;
+border: 1px solid #111;
+}
+
+.task_text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 30px;
+    margin-left: 5px;
+}
+
+.task_delete{
+    width: 35px;
+    height: 35px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin-right: 2px;
+}
+
+.task_card_bottom_line{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 5px;
+}
+
+.task_delete:hover{
+    background-color: #ebebeb;
+}
+
+.delete_icon{
+    width: 20px;
+    opacity: 0.5; /* better than 50% */
+    margin-right: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.task_delete:hover .delete_icon{
+    opacity: 0.8; /* better than 80% */
+}
